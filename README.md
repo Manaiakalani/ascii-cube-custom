@@ -1,6 +1,7 @@
 <div align="center">
   <img src="docs/assets/logo.svg" alt="ASCII Cube Studio logo" width="96" />
   <h1>ASCII Cube Studio</h1>
+  <img src="docs/assets/hero.gif" alt="ASCII Cube Studio screenshot" width="800" />
 </div>
 
 [Live demo](https://manaiakalani.github.io/ascii-cube-custom/) · [About page](https://manaiakalani.github.io/ascii-cube-custom/about.html)
