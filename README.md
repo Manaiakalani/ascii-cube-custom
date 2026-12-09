@@ -1,4 +1,6 @@
-# ASCII Cube Studio
+<div align="center">
+  <h1>ASCII Cube Studio</h1>
+</div>
 
 [Live demo](https://manaiakalani.github.io/ascii-cube-custom/) · [About page](https://manaiakalani.github.io/ascii-cube-custom/about.html)
 
