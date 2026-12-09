@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="docs/assets/logo.svg" alt="ASCII Cube Studio logo" width="96" />
   <h1>ASCII Cube Studio</h1>
 </div>
 
