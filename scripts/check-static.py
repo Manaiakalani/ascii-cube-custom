@@ -236,7 +236,15 @@ def check_scripts(page: PageParser, errors: list[str]) -> None:
         kind = script["type"]
         label = f"{page.filename} script #{index}"
         source = script["data"]
-        if kind == "importmap":
+        if kind == "application/ld+json":
+            try:
+                data = json.loads(source)
+            except json.JSONDecodeError as exc:
+                errors.append(f"{label}: JSON-LD script is not valid JSON ({exc})")
+                continue
+            if not isinstance(data, dict) or "@context" not in data:
+                errors.append(f"{label}: JSON-LD script needs an @context")
+        elif kind == "importmap":
             importmap_count += 1
             try:
                 data = json.loads(source)

@@ -85,6 +85,8 @@ The cube scales in over 2.2 seconds. The animation loop pauses while the tab is 
 ```
 index.html               Studio: scene, shader, and upload UI
 about.html               Short write-up of the same pipeline
+robots.txt               Points crawlers at the sitemap
+sitemap.xml              Lists the two pages on GitHub Pages
 scripts/check-static.py  HTML, inline script, and Docker checks
 Dockerfile               nginx:alpine image
 docker-compose.yml       Publishes host port 8080
@@ -93,6 +95,10 @@ docker-compose.yml       Publishes host port 8080
 ```
 
 `python3 scripts/check-static.py` is what CI runs. It needs Node on `PATH` so it can syntax-check the inline scripts.
+
+## Contributing
+
+Issues and pull requests are welcome. There is no build step; run `python3 scripts/check-static.py` before opening a PR.
 
 ## License
 

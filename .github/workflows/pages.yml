@@ -29,7 +29,9 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p _site
-          cp index.html about.html _site/
+          cp index.html about.html robots.txt sitemap.xml _site/
+          mkdir -p _site/docs/assets
+          cp docs/assets/hero.gif _site/docs/assets/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
